@@ -1,7 +1,7 @@
 <h1 align="center">Olá, eu sou Bruno Roberto 👋</h1>
 
 <p align="center">
-  Desenvolvedor Full Stack com foco em Laravel, PHP, JavaScript e PostgreSQL
+  Desenvolvedor Full Stack · Laravel, PHP, JavaScript, Vue.js e PostgreSQL
 </p>
 
 <p align="center">
@@ -12,67 +12,17 @@
   <a href="mailto:brunorobertodev@hotmail.com">E-mail</a>
 </p>
 
-## Sobre mim
+Formado em Ciência da Computação, desenvolvo sites e sistemas web de ponta a ponta — da interface e experiência visual às regras de negócio, painéis administrativos e banco de dados.
 
-Sou formado em Ciência da Computação e desenvolvedor full stack. Crio sites e sistemas web, trabalhando da experiência visual e das interfaces até as regras de negócio e os dados.
+## Stack
 
-Meu foco principal está no ecossistema <strong>PHP/Laravel</strong>, com <strong>JavaScript</strong> e <strong>PostgreSQL</strong>. Também desenvolvi projetos com Flutter, Dart e Firebase, além de aplicações de estudo com React, Node.js e TypeScript.
-
-## Tecnologias
-
-<strong>Principal</strong>
-
-<p>
-  <code>PHP</code>
-  <code>Laravel</code>
-  <code>JavaScript</code>
-  <code>PostgreSQL</code>
-  <code>Blade</code>
-  <code>HTML</code>
-  <code>CSS</code>
-</p>
-
-<strong>Interfaces e ferramentas</strong>
-
-<p>
-  <code>Bootstrap</code>
-  <code>Tailwind CSS</code>
-  <code>Vite</code>
-  <code>Git</code>
-  <code>GitHub</code>
-</p>
-
-<strong>Outros projetos</strong>
-
-<p>
-  <code>Flutter</code>
-  <code>Dart</code>
-  <code>Firebase</code>
-  <code>React</code>
-  <code>Node.js</code>
-  <code>TypeScript</code>
-</p>
+`PHP` `Laravel` `JavaScript` `Vue.js` `PostgreSQL` `Blade` `HTML` `CSS` `Tailwind CSS` `Bootstrap` `Vite` `Git`
 
 ## Projetos em destaque
 
-### [Budget Analyzer](https://github.com/BrunoRoberto-Dev/Budget-Analyzer-Updates)
+> Os códigos-fonte destes sites em produção estão em repositórios privados; abaixo estão os links públicos e os cases no meu portfólio.
 
-Aplicativo desktop voltado à análise e comparação de orçamentos clínicos, com importação por planilhas, indicadores financeiros e exportação de relatórios em Excel e PDF. O repositório público funciona como canal oficial de distribuição e atualizações; o código-fonte não é publicado.
-
-### [Portfólio em Laravel](https://github.com/BrunoRoberto-Dev/Portifolio-Laravel)
-
-Versão do meu portfólio desenvolvida com Laravel 12 e Blade, usando Vite, Tailwind CSS e Bootstrap. Inclui uma área interna para gerenciamento e publicação de conteúdo.
-
-### [Meu Foco Total](https://github.com/BrunoRoberto-Dev/meu_foco_total)
-
-Aplicativo de TCC criado para ajudar na concentração e na produtividade. Desenvolvido com Flutter e Dart, com integração ao Firebase para autenticação.
-
-### [Portfólio](https://github.com/BrunoRoberto-Dev/Portifolio)
-
-Portfólio web desenvolvido com HTML, CSS e JavaScript, reunindo minha apresentação profissional e projetos realizados.
-
-## Contato
-
-- [LinkedIn](https://br.linkedin.com/in/brunorobertodev)
-- [Portfólio](https://brunoroberto-dev.github.io/Portifolio/)
-- [E-mail](mailto:brunorobertodev@hotmail.com)
+- **[3º Simpósio Internacional de Doenças Raras](https://www.doencasraras.art.br/)** ([case](https://brunoroberto-dev.github.io/Portifolio/views/projects/doencas-raras.html)) — Portal e sistema de evento com inscrições, programação, área do inscrito e certificados (`Laravel`, `JavaScript`, `WebGL`).
+- **[Dr. Valderilio Feijó Azevedo](https://www.valderilioazevedo.com.br/)** ([case](https://brunoroberto-dev.github.io/Portifolio/views/projects/valderilio.html)) — Site institucional com gestão de conteúdo e sistema de agendamento de compromissos (`Laravel`, `Vue 3`, `Vite`).
+- **[Portal da Cultura de Peruíbe](https://cultura.peruibe.sp.gov.br/)** ([case](https://brunoroberto-dev.github.io/Portifolio/views/projects/cultura.html)) — Portal público e painel interno para publicação de notícias, eventos e artistas locais (`Laravel`, `PostgreSQL`, `Bootstrap`).
+- **[Portal de Serviços de Peruíbe](https://servicos.peruibe.sp.gov.br/)** ([case](https://brunoroberto-dev.github.io/Portifolio/views/projects/servicos.html)) — Navegação por cartas de serviço e secretarias com alto contraste e painel administrativo (`Laravel`, `JavaScript`, `Acessibilidade`).
